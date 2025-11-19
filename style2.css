@@ -1,0 +1,60 @@
+h1{
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    color:black;
+}
+#navbar{
+    height: 80px;
+ 
+    font-weight:900;
+    background-color: #40404044;
+    position: relative;
+    display:flex;
+    
+
+
+}
+body{
+    background-image: url(study_photo.jpg);
+    background-size:cover;
+    
+    
+
+}
+a{
+    margin-right: 200px;
+    line-height: 1.2cm;
+    margin-left: 20px;
+
+    
+}
+button{
+    background-color:cadetblue;
+}
+ul{
+    font-weight: 800;
+}
+p{
+    font-weight: 800;
+}
+footer{
+    text-align: center;
+}
+#logo{
+    height:10px;
+    widhth:10px;
+    position:absolute;
+    bottom:710px;
+    right:10px;
+    
+}
+img{
+    height: 50px;
+    width:100px;
+    background-color:rgba(169, 169, 169, 0.682) ;
+}
+@media(min-width:360px)and(max-width:3840px){
+    body{
+        background-image: url(study_photo.jpg);
+    }
+}
